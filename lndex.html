@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>تسجيل الدخول</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <video class="video-bg" autoplay loop muted playsinline poster="bg-page2.jpg">
+    <source src="VID_20261216_152650_842.mp4" type="video/mp4" />
+  </video>
+  <div class="overlay"></div>
+
+  <main class="page-wrap">
+    <section class="card">
+      <h1 class="card-title">منوره يقلبي </h1>
+      <p class="card-text">اكتبي يوزر وباسورد يحبي.</p>
+
+      <form id="loginForm">
+        <div class="field">
+          <label for="username"></label>
+          <input type="text" id="username" placeholder="الاسم" required />
+        </div>
+
+        <div class="field">
+          <label for="password"></label>
+          <div class="password-box">
+            <input type="password" id="password" placeholder="اكتبي باسورد" required />
+            <button
+              type="button"
+              id="togglePassword"
+              class="eye-btn"
+              aria-label="إظهار أو إخفاء كلمة المرور"
+              aria-pressed="false"
+            >
+              <!-- عين مقفولة -->
+              <svg id="eyeClosed" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17.94 17.94A10.94 10.94 0 0 1 12 20c-7 0-11-8-11-8a21.77 21.77 0 0 1 5.06-7.94" />
+                <path d="M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a21.85 21.85 0 0 1-2.16 3.19" />
+                <line x1="1" y1="1" x2="23" y2="23" />
+              </svg>
+
+              <!-- عين مفتوحة -->
+              <svg id="eyeOpen" class="hidden-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" />
+                <circle cx="12" cy="12" r="3" />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <button type="submit" class="btn">ادخلي يقلبي</button>
+        <p id="errorMsg" class="error-msg"></p>
+      </form>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
